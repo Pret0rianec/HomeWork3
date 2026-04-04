@@ -32,7 +32,7 @@ void main() {
     int paper = 480;
     int student = lyudPavl + annSerg + ekatAndr;
     int listStud = paper / student;
-    System.out.println("На каждого ученика рассчитано " + listStud +" листов бумаги");
+    System.out.println("На каждого ученика рассчитано " + listStud + " листов бумаги");
 
     // Task4
     System.out.println("    Task_4:");
@@ -53,9 +53,54 @@ void main() {
     byte totalClasses = 120 / 6;
     int whitePaint = totalClasses * 2;
     int brownPaint = totalClasses * 4;
-    System.out.println("В школе, где " + totalClasses + " классов, нужно " + whitePaint + " банок белой краски и " + brownPaint + " банок коричневой краски");
+    System.out.println("В школе, где " + totalClasses + " классов, нужно "
+            + whitePaint + " банок белой краски и " + brownPaint + " банок коричневой краски");
 
     // Task6
     System.out.println("    Task_6:");
+    byte banana = 5;
+    byte oneBbananaGr = 80;
+    byte milk = 2;
+    byte oneMilkGr = 105;
+    byte iceCream = 2;
+    byte oneIceCreamGr = 100;
+    byte egg = 4;
+    byte oneEggGr = 70;
+    int blendedGr = banana * oneBbananaGr + milk * oneMilkGr + iceCream * oneIceCreamGr + egg * oneEggGr;
+    float blendedKg = blendedGr / 1000;
+    System.out.println("Масса завтрака в граммах равна " + blendedGr);
+    System.out.println("Масса завтрака в килограммах равна " + blendedKg);
 
+    // Task7
+    System.out.println("    Task_7:");
+    short loseWeightGr = 7000;
+    short weightLossMin = 250;
+    short weightLossMax = 500;
+    int weightLossMinDay = loseWeightGr / weightLossMin;
+    int weightLossMaxDay = loseWeightGr / weightLossMax;
+    System.out.println("Если спортсмен будет терять каждый день по 250 грамм, " +
+            "то потребуется " + weightLossMinDay + " дней");
+    System.out.println("Если спортсмен будет терять каждый день по 500 грамм, " +
+            "то потребуется " + weightLossMaxDay + " дней");
+
+    // Task8
+    System.out.println("    Task_8:");
+    int masha = 67760;
+    int masha10 = masha * 10 / 100;
+    masha += masha10;
+    int mashaYear = masha10 * 12;
+    System.out.println("Маша теперь получает " + masha + " рублей. " +
+            "Годовой доход вырос на " + mashaYear + " рублей.");
+    int denis = 83690;
+    int denis10 = denis * 10 / 100;
+    denis += denis10;
+    int denisYear = denis10 * 12;
+    System.out.println("Денис теперь получает " + denis + " рублей. " +
+            "Годовой доход вырос на " + denisYear + " рублей.");
+    int kristina = 76230;
+    int kristina10 = kristina * 10 / 100;
+    kristina += kristina10;
+    int kristinaYear = kristina10 * 12;
+    System.out.println("Кристина теперь получает " + kristina + " рублей. " +
+            "Годовой доход вырос на " + kristinaYear + " рублей.");
 }
